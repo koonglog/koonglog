@@ -1,0 +1,20 @@
+@charset "UTF-8";
+
+@use "../section/common/main";
+@use "../setting/var";
+
+// common components
+@use "../section/common/nav";
+@use "../section/common/profiledropdown";
+
+// section
+@use "../section/dashboard/dashboard";
+@use "../section/distribution/distribution";
+@use "../section/extservice/extservice";
+@use "../section/home/home";
+@use "../section/loganalysis/loganalysis";
+@use "../section/login/login";
+@use "../section/mypage/mypage";
+@use "../section/notice/notice";
+@use "../section/review/review";
+@use "../section/signup/signup";
